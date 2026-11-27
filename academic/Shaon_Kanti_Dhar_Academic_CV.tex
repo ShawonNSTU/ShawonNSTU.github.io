@@ -1,0 +1,167 @@
+% Shaon Kanti Dhar - Academic CV
+% Build: xelatex Shaon_Kanti_Dhar_Academic_CV.tex
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[top=0.75in,bottom=0.75in,left=0.85in,right=0.85in]{geometry}
+\usepackage{fontspec}
+\setmainfont{texgyrepagella}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{needspace}
+\usepackage{fancyhdr}
+\usepackage[colorlinks=true,urlcolor=linkc,linkcolor=black]{hyperref}
+
+\definecolor{linkc}{HTML}{0B4F6C}
+\definecolor{muted}{HTML}{555555}
+\hypersetup{pdftitle={Shaon Kanti Dhar - Curriculum Vitae},pdfauthor={Shaon Kanti Dhar}}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[R]{\small\color{muted}Shaon Kanti Dhar \textperiodcentered\ CV \textperiodcentered\ \thepage}
+\fancypagestyle{first}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[R]{\small\color{muted}\thepage}}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{leftmargin=1.2em,itemsep=1.5pt,topsep=2pt,parsep=0pt,label=\textbullet}
+
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\vspace{-6pt}\textcolor{muted}{\rule{\linewidth}{0.4pt}}]
+\titlespacing*{\section}{0pt}{14pt}{6pt}
+\titleformat{\subsection}{\normalsize\bfseries\itshape}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{8pt}{3pt}
+
+% \entry{title}{date}{second line}
+\newcommand{\entry}[3]{\Needspace{4\baselineskip}\textbf{#1}\hfill{\color{muted}#2}\par{\itshape #3}\par}
+\newcommand{\gap}{\vspace{6pt}}
+
+\begin{document}
+\thispagestyle{first}
+
+% ================= HEADER =================
+\begin{center}
+{\fontsize{22}{26}\selectfont\bfseries Shaon Kanti Dhar}\par\vspace{5pt}
+Project Leader, Samsung R\&D Institute Bangladesh, Dhaka, Bangladesh\par\vspace{3pt}
+{\small \href{mailto:shaonkantidhar07@gmail.com}{shaonkantidhar07@gmail.com}
+\enspace\textperiodcentered\enspace \href{https://shawonnstu.github.io/academic/}{shawonnstu.github.io/academic}
+\\[2pt] \href{https://github.com/ShawonNSTU}{github.com/ShawonNSTU}
+\enspace\textperiodcentered\enspace \href{https://www.linkedin.com/in/shaon-kanti-dhar}{linkedin.com/in/shaon-kanti-dhar}}
+\end{center}
+
+% ================= RESEARCH INTERESTS =================
+\section{Research Interests}
+Trustworthy AI systems on personal devices, in two directions:
+\begin{itemize}
+  \Needspace{3\baselineskip}\item \textbf{Grounded LLM systems:} retrieval and agent methods that make LLM answers traceable to their sources, including documents with tables and structured data.
+  \Needspace{3\baselineskip}\item \textbf{Security and privacy for wearables and IoT:} authentication and privacy on earbuds, smartwatches, AR/VR headsets and connected devices, using voice, behaviour and context.
+\end{itemize}
+
+% ================= EDUCATION =================
+\section{Education}
+\entry{Noakhali Science and Technology University, Bangladesh}{2015 -- 2019}{B.Sc. in Information and Communication Engineering}
+\begin{itemize}
+  \item CGPA: 3.51 / 4.00
+  \item Final-year project: \textit{Travel Assistant}, an Android app that screens uploaded photos with Firebase ML Kit and a content-moderation API (\href{https://drive.google.com/file/d/1Dq82T5FAXLuBrWfTkniQ3sxqkyNYSYFE/}{report})
+\end{itemize}
+
+% ================= PATENTS =================
+\section{Patents}
+\begin{enumerate}[leftmargin=2.4em,itemsep=5pt,,label={[P\arabic*]}]
+  \Needspace{3\baselineskip}\item \textbf{Method to reduce light flicker while recording video.} Samsung Electronics, 2025. Co-inventor.\\
+  Synchronizes camera settings to reduce light flicker when several cameras record at once.
+  \Needspace{3\baselineskip}\item \textbf{Wearable device and control method therefor.} Samsung Electronics, 2022. Co-inventor.\\
+  Published as \href{https://patents.google.com/patent/US20230229260A1/en}{US 2023/0229260 A1}.\\
+  Uses sensor data to tell intentional touches from accidental ones on wireless earbuds.
+\end{enumerate}
+
+% ================= INVENTION DISCLOSURES =================
+\section{Invention Disclosures}
+{\small\color{muted}Internal proposals submitted at Samsung R\&D Institute Bangladesh; not publicly available.}\par\vspace{4pt}
+\begin{enumerate}[leftmargin=2.4em,itemsep=5pt,,label={[D\arabic*]}]
+  \Needspace{3\baselineskip}\item \textbf{Missed-speech recovery for voice calls.} Mar 2025.\\
+  Detects speech lost to disconnection, poor audio or noise during a call and recovers it so the conversation continues without gaps.
+  \Needspace{3\baselineskip}\item \textbf{Trust-aware audio routing for Bluetooth multipoint earbuds.} Dec 2024.\\
+  Shared or multipoint earbuds can play calls and private notifications to the wrong listener. Proposed per-earbud trust levels from on-device speaker verification and context (wear sensors, connection state, location), and an audio-sensitivity classifier using rules, ASR and NLP, so private audio plays only in a trusted earbud.
+  \Needspace{3\baselineskip}\item \textbf{Shoulder-surfing defence for VR typing.} May -- Aug 2024.\\
+  A virtual keyboard that moves, tilts or resizes every few keystrokes within comfortable reach, so filmed hand movements do not reveal passwords, with a security mode that adapts to the surroundings.
+  \Needspace{3\baselineskip}\item \textbf{Context-aware authentication against fraud.} Feb -- Apr 2024.\\
+  Senses behaviour and context, uses an LLM to spot deceptive or coerced situations, and raises security step by step to block fraudulent authorization.
+  \Needspace{3\baselineskip}\item \textbf{Conversational question answering on audio media.} Jan 2024.\\
+  Extracts audio embedded in documents and web pages, transcribes it with Whisper and answers questions about it with GPT-3.5.
+  \Needspace{3\baselineskip}\item \textbf{Overexertion warning for wearables.} Dec 2023.\\
+  Estimates blood lactate with optical sensing on a smartwatch and combines it with heart rate, temperature, motion, sleep and food intake to warn before over-exercise without false alarms.
+\end{enumerate}
+
+% ================= RESEARCH-ORIENTED PROJECTS =================
+\section{Selected Applied AI Projects}
+\entry{Grounded Question Answering over Enterprise Documents}{Jul 2025 -- Mar 2026}{Architect and lead developer, Samsung R\&D Institute Bangladesh}
+\begin{itemize}
+  \item Agentic retrieval-augmented assistant: an agent plans searches, reads, and searches again until it has enough evidence, then answers with numbered citations to exact pages.
+  \item Hybrid retrieval combining vector and full-text search with Reciprocal Rank Fusion, reranked by a cross-encoder; table-aware chunking so questions that need two tables can be answered.
+  \item Open-weight models served with vLLM; role-based and row-level access control. Used by 500+ engineers.
+\end{itemize}
+\gap
+\entry{Generating QA Test Cases from a UI/UX Specification}{Dec 2023 -- Jun 2024}{Designer and developer, Samsung R\&D Institute Bangladesh}
+\begin{itemize}
+  \item Fine-tuned a language model on the product's UI/UX guide to write test cases with steps and expected results.
+  \item Built an LLM-based system that versions each test case through the release cycle. Used by 40+ QA engineers and applied in 60+ projects.
+\end{itemize}
+\gap
+\entry{Automated Quality Checks on Every Commit (PQM Agent)}{Dec 2025 -- present}{Designer and developer, Samsung R\&D Institute Bangladesh}
+\begin{itemize}
+  \item Agent that runs static analysis, unit tests, an architecture-maturity score and a regression check on every push. In use across the organization; saves about 30\% of release time.
+\end{itemize}
+
+% ================= EXPERIENCE =================
+\section{Professional Experience}
+\entry{Samsung R\&D Institute Bangladesh, Dhaka}{Oct 2019 -- present}{}
+\begin{itemize}
+  \Needspace{3\baselineskip}\item \textbf{Project Leader}, SmartThings Pro (Dec 2025 -- present). Lead a team of 12 engineers on Samsung's IoT building-management platform; architected its B2B AI agent.
+  \Needspace{3\baselineskip}\item \textbf{Lead Engineer} (Mar 2025 -- Dec 2025). Led the SmartThings showroom apps Lounge and Virtual Studio, shown at IFA 2024 and CES 2025; built the enterprise RAG assistant.
+  \Needspace{3\baselineskip}\item \textbf{Senior Software Engineer} (Mar 2022 -- Mar 2025). Built the AI test-management system.
+  \Needspace{3\baselineskip}\item \textbf{Software Engineer} (Oct 2019 -- Mar 2022). Built web apps and REST APIs for Samsung 5G network data visualization.
+\end{itemize}
+\gap
+\entry{Opus Technology Limited, Dhaka}{Aug 2018}{Software Engineering Intern}
+
+% ================= HONORS =================
+\section{Honors and Awards}
+\begin{itemize}
+  \item Excellence Award, Samsung R\&D Institute Bangladesh, Q1 2025: for invention work on missed-speech recovery and Bluetooth multipoint security.
+  \item Excellence Award, Q4 2024: for Next SmartThings and Lounge, shown at CES 2025.
+  \item Icon Award, May -- Jun 2024: for Virtual Studio, a SmartThings retail showroom.
+  \item Excellence Award, Q1 2024: for the AI test-management system.
+  \item Icon of the Month, Mar -- Apr 2022: for major features of an internal tool used by Samsung teams.
+  \item Excellence Award, Q2 2020: for 5G network data visualization.
+  \item Samsung Global Software Certificate: Professional (Feb 2022) and Advanced (Oct 2019).
+  \item 1st Runner-up, Intra University Programming Contest 2016, NSTU; 2nd Runner-up, Intra ICE Programming Contest 2016, NSTU.
+\end{itemize}
+
+% ================= SERVICE =================
+\section{Leadership and Service}
+\begin{itemize}
+  \item Vice President, ICE Programming Club, NSTU; mentored junior programmers.
+  \item Problem setter, Intra University Programming Contest 2018 and 2019, NSTU.
+  \item Judge and problem setter, Intra ICE Programming Contest 2017 and ICE FEST Programming Contest 2018, NSTU.
+  \item Wrote problem solutions and algorithm explanations for a competitive programming blog, 2016 -- 2019 (\href{https://nstu-coding-planet.blogspot.com/}{blog}).
+\end{itemize}
+
+% ================= SKILLS =================
+\section{Technical Skills}
+\begin{itemize}
+  \Needspace{3\baselineskip}\item \textbf{AI and ML:} LLM fine-tuning, retrieval-augmented generation, agent workflows, hybrid search and reranking, vLLM, LangChain, Whisper (ASR)
+  \Needspace{3\baselineskip}\item \textbf{Languages:} Python, Java, TypeScript, Kotlin
+  \Needspace{3\baselineskip}\item \textbf{Systems:} FastAPI, Spring Boot, PostgreSQL with pgvector, MongoDB, Redis, Docker, AWS
+\end{itemize}
+
+% ================= REFERENCES =================
+\section{References}
+\textbf{Tanvir Zaman Khan}\par
+Assistant Professor, Department of Information and Communication Engineering\par
+Noakhali Science and Technology University, Noakhali, Bangladesh\par
+Email: \href{mailto:tzkhan19@nstu.edu.bd}{tzkhan19@nstu.edu.bd}\par
+{\itshape Relationship: undergraduate thesis supervisor}\par
+\vspace{6pt}
+{\color{muted}Additional references available on request.}
+
+\end{document}
