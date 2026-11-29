@@ -41,7 +41,7 @@ function vHome(){
   return '<div class="wrap">'+sheet('A-00','Home')+
   '<section class="hero">'+
     '<div>'+
-      '<span class="eyebrow">Lead Engineer / AI Engineering</span>'+
+      '<span class="eyebrow">Project Leader / AI Engineering</span>'+
       '<h1>Building <em>AI-enabled Software</em> and the <em>Agents</em> that power it.</h1>'+
       '<p class="lead"><b>7+ years</b> at Samsung R&amp;D Institute Bangladesh, working across the <b>Samsung SmartThings ecosystem</b>. I develop <b>AI-based solutions</b> for its B2B platform, with <b>IoT security</b> built in. I also created an <b>AI-driven SQE</b> (software quality engineering) solution that speeds up product releases and <b>saves 30% of release time</b>.</p>'+
       '<div class="actions"><a class="btn dark" href="#work">View selected work'+arrow+'</a><a class="btn" href="#cv">View CV</a><a class="btn" href="#research">Research</a></div>'+
@@ -57,9 +57,9 @@ function vHome(){
     '<div class="wrap"><div class="rail-ctl"><button type="button" id="rail-btn" aria-pressed="false"><span aria-hidden="true">❚❚</span><span>PAUSE</span></button></div></div>'+
   '</section>'+
   '<section class="sec"><div class="wrap"><div class="sec-h"><div><span class="eyebrow">Research &amp; patents</span><h2>Research <em>highlights</em></h2></div>'+ext('All research','#research')+'</div><div class="list">'+
-    '<a href="#research"><span class="n">01</span><div><b>Method to reduce light flicker while recording video</b><div class="muted" style="font-size:14.5px; margin-top:4px; max-width:70ch">Syncs camera settings to cut light flicker when recording with several cameras at once.</div></div><span class="mono muted">Aug 2025</span></a>'+
-    '<a href="#research"><span class="n">02</span><div><b>Missed-speech recovery for voice calls</b><div class="muted" style="font-size:14.5px; margin-top:4px; max-width:70ch">Detects when parts of a call are lost to disconnection, poor audio or noise, and recovers the missed speech so the conversation continues without gaps.</div></div><span class="mono muted">Mar 2025</span></a>'+
-    '<a href="#research"><span class="n">03</span><div><b>A method to increase security when using Bluetooth multipoint</b><div class="muted" style="font-size:14.5px; margin-top:4px; max-width:70ch">Rates each earbud\'s trust from the wearer\'s voice, so private audio only plays in a trusted earbud.</div></div><span class="mono muted">Dec 2024</span></a>'+
+    '<a href="#research"><span class="n">01</span><div><b>Detecting missed speech during earbud calls</b><div class="muted" style="font-size:14.5px; margin-top:4px; max-width:70ch">Detects when a listener on earbuds has likely missed part of a call, tells both callers, and highlights the missed part in the transcript.</div></div><span class="mono muted">Mar 2025</span></a>'+
+    '<a href="#research"><span class="n">02</span><div><b>Trust-aware audio routing for Bluetooth multipoint earbuds</b><div class="muted" style="font-size:14.5px; margin-top:4px; max-width:70ch">Rates each earbud\'s trust from the wearer\'s voice, so private audio only plays in a trusted earbud.</div></div><span class="mono muted">Dec 2024</span></a>'+
+    '<a href="#research"><span class="n">03</span><div><b>Wearable device and control method therefor</b><div class="muted" style="font-size:14.5px; margin-top:4px; max-width:70ch">US Patent 12,153,759, granted Nov 2024. Distinguishes intentional from accidental touches on wireless earbuds using their built-in sensors.</div></div><span class="mono muted">Nov 2024</span></a>'+
   '</div></div></section>'+
   '<section class="sec"><div class="wrap"><div class="sec-h"><div><span class="eyebrow">Project index</span><h2>Roles, stacks &amp; <em>links</em></h2></div><p>Every project in one list. Open a row for the role, stack and sources.</p></div><div class="acc">'+recs+'</div></div></section>'+
   '<section class="sec"><div class="wrap"><div class="sec-h"><div><span class="eyebrow">Updates</span><h2>Recent <em>milestones</em></h2></div>'+ext('All news','#about')+'</div>'+newsList(6)+'</div></section>';
@@ -73,10 +73,10 @@ function vAbout(){
   '<div class="about">'+
     '<div class="about-text">'+
       '<p>I\'m a Project Leader at Samsung R&amp;D Institute Bangladesh in Dhaka. I joined in October 2019 as a Software Engineer and moved through Senior Software Engineer (2022) and Lead Engineer (2025) to Project Leader in December 2025. I now lead 12 engineers across frontend, backend, database and cloud on <a href="#smartthings-pro">SmartThings Pro</a>, Samsung\'s IoT and building-management platform for businesses.</p>'+
-      '<p>AI engineering is a growing part of my work. I architected the SmartThings Pro B2B AI Agent, which runs at Starbucks. I architected an <a href="#enterprise-ai-assistant">enterprise AI assistant</a>, an agentic RAG system that answers questions from documents and data with page-level citations, now used by more than 500 engineers. I built the <a href="#quality-agent">PQM Agent</a>, an AI-driven SQE solution that checks every pushed commit and saves 30% of release time across the organization. Before that I fine-tuned a model on our UI/UX guide and built the LLM-based system behind <a href="#test-management">AI Test Management</a>, used by more than 40 QA engineers.</p>'+
-      '<p>I work where software meets physical devices. For SmartThings Pro I built the 3D Map View, multi-site management and property dashboard, and led the performance work that improved load time and rendering speed by 15%. I also led the <a href="#lounge">Lounge</a> and <a href="#virtual-studio">Virtual Studio</a> retail web apps, shown at IFA 2024 in Berlin, with Lounge also at CES 2025 in Las Vegas.</p>'+
-      '<p>Alongside product work I do <a href="#research">research</a> on security and privacy, AI and wearable sensing. I\'m a co-inventor on two Samsung patents and six further invention proposals, from Bluetooth multipoint security and secure typing for VR headsets to context-aware authentication and missed-speech recovery for voice calls. My work has earned six Samsung R&amp;D <a href="#recognition">awards</a>.</p>'+
-      '<p>I studied <a href="#education">Information and Communication Engineering at Noakhali Science and Technology University</a> (CGPA 3.51/4.00), where I was Vice President of the programming club and set problems for university contests.</p>'+
+      '<p>AI engineering is a growing part of my work. I architected the SmartThings Pro B2B AI Agent, live at Starbucks in South Korea since August 2026. I architected an <a href="#enterprise-ai-assistant">enterprise AI assistant</a>, an agentic RAG system that answers questions from documents and data with page-level citations, now used by more than 500 engineers. I built the <a href="#quality-agent">PQM Agent</a>, an AI-driven SQE solution that checks every pushed commit and saves 30% of release time across the organization. Before that I fine-tuned a model on our UI/UX guide and built the LLM-based system behind <a href="#test-management">AI Test Management</a>, used by more than 40 QA engineers.</p>'+
+      '<p>I work where software meets physical devices. For SmartThings Pro I built the 3D Map View, multi-site management and property dashboard, and led the performance work that improved load time and rendering speed by 15%. I also led the <a href="#lounge">Lounge</a> and <a href="#virtual-studio">Virtual Studio</a> retail web apps, shown at IFA 2024 in Berlin. Next SmartThings, the SmartThings for Ships I helped build, was shown at CES 2025 in Las Vegas.</p>'+
+      '<p>Alongside product work I do <a href="#research">research</a> on security and privacy, AI and wearable sensing. I\'m a co-inventor on a granted US patent and on a second invention Samsung has approved for patent filing, and I have written six research proposals, from Bluetooth multipoint security and secure typing for VR headsets to context-aware authentication and detecting missed speech during earbud calls. My work has earned six Samsung R&amp;D <a href="#recognition">awards</a>.</p>'+
+      '<p>I studied <a href="#education">Information and Communication Engineering at Noakhali Science and Technology University</a> (CGPA 3.51/4.00), where I was Vice President of the ICE Programming Club.</p>'+
     '</div>'+
     '<aside class="about-card"><img src="assets/img/photo.webp" alt="Shaon Kanti Dhar" width="655" height="655"><dl class="kv">'+
       '<dt>Role</dt><dd>Project Leader, SmartThings Pro</dd><dt>Company</dt><dd>Samsung R&amp;D Institute Bangladesh</dd><dt>Team</dt><dd>12 engineers</dd><dt>Focus</dt><dd>Secured IoT platforms, AI engineering, real-time web</dd><dt>Based in</dt><dd>Dhaka, Bangladesh</dd></dl>'+
@@ -106,7 +106,7 @@ function vResearch(){
   '</div>';
 }
 
-var CV_PDF='files/Shaon_Kanti_Dhar_CV.pdf?v=20261126';
+var CV_PDF='files/Shaon_Kanti_Dhar_CV.pdf?v=20261129';
 function vCV(){
   return '<div class="wrap">'+
   '<div class="cv-head"><div><span class="eyebrow">Curriculum vitae</span><h1 class="serif">My <em>CV</em></h1><p class="muted">Research interests, research and AI experience, work history, awards and skills.</p></div>'+
@@ -164,7 +164,7 @@ function vRecord(tab){
   var jobs=JOBS.map(function(j,i){return '<div class="job"><span class="n">'+String(i+1).padStart(2,'0')+'</span><div><b>'+esc(j.when)+'</b><div class="mono muted" style="margin-top:4px">'+esc(j.where)+'</div></div><div><h3>'+esc(j.title)+'</h3><p class="org"><a href="'+j.orgUrl+'">'+esc(j.org)+'</a> · '+esc(j.proj)+'</p><ul>'+j.pts.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'+chips(j.sk,2)+'</div></div>'}).join('');
   var caps=CAPS.map(function(c,i){return '<div class="cap"><span class="mono muted">'+String(i+1).padStart(2,'0')+'</span><h3>'+esc(c[0])+'</h3>'+chips(c[1],2)+'</div>'}).join('');
   var edu='<div class="edu">'+
-   '<div class="ed"><span class="mono muted">2015 – 2019</span><h3>BE in Information &amp; Communication Engineering</h3><p class="muted"><a href="https://nstu.edu.bd/">Noakhali Science and Technology University</a></p><p class="score">3.51 <small>/ 4.00 CGPA</small></p></div>'+
+   '<div class="ed"><span class="mono muted">2015 – 2019</span><h3>B.Sc. Engg. in Information &amp; Communication Engineering</h3><p class="muted"><a href="https://nstu.edu.bd/">Noakhali Science and Technology University</a></p><p class="score">3.51 <small>/ 4.00 CGPA</small></p></div>'+
    '<div class="ed"><span class="mono muted">2012 – 2014</span><h3>HSC, Science</h3><p class="muted"><a href="https://fgc.gov.bd/">Feni Govt. College</a></p><p class="score">4.80 <small>/ 5.00</small></p></div>'+
    '<div class="ed"><span class="mono muted">2008 – 2012</span><h3>SSC, Science</h3><p class="muted"><a href="https://en.wikipedia.org/wiki/Feni_Government_Pilot_High_School">Feni Govt. Pilot High School</a></p><p class="score">5.00 <small>/ 5.00</small></p></div></div>';
   return '<div class="wrap">'+sheet('A-06','Record')+
@@ -180,14 +180,14 @@ function vRecognition(){
   var certs=CERTS.map(function(c,i){var inner='<span class="n">'+String(i+1).padStart(2,'0')+'</span><div><b>'+esc(c[0])+'</b><div class="mono muted" style="margin-top:4px">'+esc(c[1])+'</div></div><span class="mono muted">'+(c[2]?'Verify ↗':'Samsung')+'</span>'; return c[2]?'<a href="'+c[2]+'">'+inner+'</a>':'<div class="row">'+inner+'</div>'}).join('');
   var cont=CONTESTS.map(function(c,i){return '<div class="row"><span class="n">'+String(i+1).padStart(2,'0')+'</span><div><b>'+esc(c[0])+'</b><div class="mono muted" style="margin-top:4px">'+esc(c[1])+'</div></div><span></span></div>'}).join('');
   return '<div class="wrap">'+sheet('A-07','Recognition')+
-  '<div class="case-hero"><span class="eyebrow">05 / Awards</span><h1>Awards</h1><p class="tagline">Awards, certificates and my competitive programming record.</p></div>'+
+  '<div class="case-hero"><span class="eyebrow">05 / Awards</span><h1>Awards</h1><p class="tagline">Samsung awards, certificates and student leadership.</p></div>'+
   '<section class="sec"><div class="rec-grid" data-group="rec">'+
     AWARDS.map(function(a){return '<article class="rc aw"><button class="shot" type="button" data-cap="'+esc(a.name+', '+a.period)+'"><img src="'+a.img+'" alt="'+esc(a.name+' certificate for '+a.period+', presented to Shaon Kanti Dhar')+'" loading="lazy"></button><div class="pad"><span class="eyebrow gold">'+esc(a.period)+'</span><h3>'+esc(a.name)+'</h3><p class="muted">'+esc(a.note)+'</p>'+(a.link?ext('LinkedIn post',a.link):'')+'</div></article>'}).join('')+
     '<article class="rc ces"><button class="shot" type="button" data-cap="CES 2025 Las Vegas: SmartThings on show" style="height:100%"><img src="assets/img/ces.webp" alt="Visitors at a Samsung SmartThings display wall at CES 2025" style="aspect-ratio:auto; height:100%"></button></article>'+
-    '<article class="rc cesx"><div class="pad"><span class="eyebrow">CES 2025 · Las Vegas</span><h3>Where the Q4 2024 work was shown</h3><p class="muted">Samsung showed the Next SmartThings work and Lounge at CES 2025, January 7 to 10. The Excellence Award for October to December 2024 was for this work.</p></div></article>'+
+    '<article class="rc cesx"><div class="pad"><span class="eyebrow">CES 2025 · Las Vegas</span><h3>Next SmartThings on show</h3><p class="muted">Samsung showed Next SmartThings, the SmartThings for Ships I helped build, at CES 2025, January 7 to 10.</p></div></article>'+
   '</div></section>'+
   '<section class="sec"><div class="sec-h"><div><span class="eyebrow">Certificates</span><h2>Samsung <em>certificates</em></h2></div></div><div class="list">'+certs+'</div></section>'+
-  '<section class="sec"><div class="sec-h"><div><span class="eyebrow">Competitive programming</span><h2>Contests &amp; <em>club</em></h2></div>'+ext('NSTU Code Academy blog','https://nstu-coding-planet.blogspot.com/')+'</div><div class="list">'+cont+'</div></section>'+
+  '<section class="sec"><div class="sec-h"><div><span class="eyebrow">Student leadership</span><h2>Programming <em>club</em></h2></div>'+ext('NSTU Code Academy blog','https://nstu-coding-planet.blogspot.com/')+'</div><div class="list">'+cont+'</div></section>'+
   '</div>';
 }
 
