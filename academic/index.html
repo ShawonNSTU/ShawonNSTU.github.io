@@ -192,7 +192,7 @@ figcaption{font-size:13.5px;color:var(--mute);margin-top:6px}
  </svg><div>
   <div class="row"><h3>Verify Before You Spend: Runtime Verification of LLM Agent Trajectories</h3></div>
   <div class="meta"><b>Shaon Kanti Dhar</b> · Independent Project · 2026</div>
-  <p>In failed τ-bench runs, the information that rules out an LLM agent's bad action is available after a median 10% of the run's tokens, but the agent acts only after 71%. Checking each requested action against what the agent has already looked up saves about twice the tokens of blocking the action, across 40,000+ public runs from τ-bench, τ²-bench and AgentDojo.</p>
+  <p>I encode τ-bench policies as past-time temporal-logic properties and check each tool call an LLM agent proposes. In failed runs, the facts that rule out the agent's bad action appear after a median 10% of its tokens, but the agent acts only after 71%. Checking requested actions against those facts saves twice the tokens of blocking at the action (5.5% vs 2.8%), but it also fires on about half of successful runs, so it suits warnings rather than halts.</p>
   <span class="tag">LLM agents</span><span class="tag">Runtime verification</span><span class="tag">Temporal logic</span><span class="tag">Agent safety</span>
  </div></div></div>
 </section>
