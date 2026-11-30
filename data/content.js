@@ -141,6 +141,7 @@ var AWARDS=[
  {name:'Excellence Award', period:'Apr – Jun 2020', note:'For my work on 5G Network Data Visualization, the web apps and APIs that present Samsung 5G network data.', img:'assets/img/award-2020-q2.webp'}
 ];
 var NEWS=[
+ ['Nov 2026','Started an independent research project on catching LLM agent runs that will break their requirements, early.'],
  ['Aug 2026','The SmartThings Pro AI agent I architected went live at Starbucks in South Korea.'],
  ['Dec 2025','Promoted to Project Leader on SmartThings Pro, leading 12 engineers.'],
  ['Dec 2025 – now','Built the PQM Agent, an AI-driven SQE solution that saves 30% of release time across the organization.'],
@@ -180,6 +181,11 @@ var ACADEMIC=[
   ['assets/img/acad-ssc-certificate.webp','Certificate','SSC certificate, Feni Government Pilot High School, 2012'],
   ['assets/img/acad-ssc-transcript.webp','Transcript','SSC academic transcript, Feni Government Pilot High School, 2012']]}
 ];
+
+/* Current research paper. Rendered at the top of the Research page and read by the chatbot. */
+var PAPER={title:'Verify Before You Spend: Runtime Verification of LLM Agent Trajectories', date:'2026', status:'Manuscript, not yet submitted',
+ desc:'In failed \u03c4-bench runs, the information that rules out an LLM agent\'s bad action is available after a median 10% of the run\'s tokens, but the agent acts only after 71%. Checking each requested action against what the agent has already looked up saves about twice the tokens of blocking the action, across 40,000+ public runs from \u03c4-bench, \u03c4\u00b2-bench and AgentDojo.',
+ tags:['LLM agents','Runtime verification','Temporal logic','Agent safety'], href:'academic/#current'};
 
 /* Research and patents, newest first. Rendered on the Research page and read by the chatbot. */
 var RESEARCH=[

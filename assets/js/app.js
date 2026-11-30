@@ -94,12 +94,34 @@ function researchRows(){
   }).join('');
 }
 
+function paperBlock(){
+  if(typeof PAPER==='undefined') return '';
+  var P=PAPER;
+  var svg='<svg class="paper-thumb" viewBox="0 0 240 150" role="img" aria-label="Timeline of a failed agent run: the deciding facts appear after 10% of tokens, the agent acts after 71%.">'+
+   '<text x="12" y="22" font-size="11" fill="currentColor" opacity=".7">failed agent run (share of tokens)</text>'+
+   '<rect x="12" y="62" width="216" height="14" rx="3" fill="currentColor" opacity=".12"/>'+
+   '<rect x="33.6" y="62" width="131.8" height="14" fill="#d97706" opacity=".55"/>'+
+   '<line x1="33.6" y1="48" x2="33.6" y2="90" stroke="#0b8a8c" stroke-width="2"/>'+
+   '<line x1="165.4" y1="48" x2="165.4" y2="90" stroke="#c23a3a" stroke-width="2"/>'+
+   '<text x="33.6" y="42" font-size="11" text-anchor="middle" fill="#0b8a8c">10%</text>'+
+   '<text x="165.4" y="42" font-size="11" text-anchor="middle" fill="#c23a3a">71%</text>'+
+   '<text x="33.6" y="104" font-size="10" text-anchor="middle" fill="currentColor" opacity=".8">facts known</text>'+
+   '<text x="165.4" y="104" font-size="10" text-anchor="middle" fill="currentColor" opacity=".8">agent acts</text>'+
+   '<text x="99.5" y="128" font-size="11" text-anchor="middle" fill="#d97706">early-detection window</text>'+
+   '<text x="12" y="92" font-size="9" fill="currentColor" opacity=".6">0</text><text x="228" y="92" font-size="9" text-anchor="end" fill="currentColor" opacity=".6">100%</text></svg>';
+  return '<section class="sec" style="padding-top:48px"><div class="sec-h"><div><span class="eyebrow">Current research</span><h2>Paper in <em>progress</em></h2></div></div>'+
+   '<div class="paper">'+svg+'<div><b style="font-size:20px">'+esc(P.title)+'</b><div class="mono muted" style="margin-top:6px">'+esc(P.status)+'</div>'+
+   '<p class="muted" style="font-size:15px; margin-top:10px; max-width:70ch">'+esc(P.desc)+'</p>'+'<div class="paper-tags">'+chips(P.tags,0)+'</div>'+
+   '</div></div></section>';
+}
+
 function vResearch(){
   var areas=RESEARCH_AREAS.map(function(a,i){return '<div class="cap"><span class="mono muted">'+String(i+1).padStart(2,'0')+'</span><h3>'+esc(a[0])+'</h3><p class="muted">'+esc(a[1])+'</p></div>'}).join('');
   var cards=function(a){return '<div class="decisions">'+a.map(function(d){return '<div class="dec"><b>'+esc(d[0])+'</b><span>'+esc(d[1])+'</span></div>'}).join('')+'</div>'};
   return '<div class="wrap">'+
   '<div class="case-hero"><span class="eyebrow">03 / Research</span><h1>Research &amp; <em>inventions</em></h1></div>'+
-  '<section class="sec" style="padding-top:48px"><div class="sec-h"><div><span class="eyebrow">Research interests</span><h2>What I <em>look into</em></h2></div></div><div class="caps" style="grid-template-columns:repeat(4,1fr)">'+areas+'</div></section>'+
+  paperBlock()+
+  '<section class="sec" ><div class="sec-h"><div><span class="eyebrow">Research interests</span><h2>What I <em>look into</em></h2></div></div><div class="caps" style="grid-template-columns:repeat(4,1fr)">'+areas+'</div></section>'+
 
   '<section class="sec"><div class="sec-h"><div><span class="eyebrow">Research experience</span><h2>Research &amp; <em>patents</em></h2></div>'+'</div><div class="list">'+
     researchRows()+'</div></section>'+
@@ -238,7 +260,7 @@ function wireMatch(){
   var ta=document.getElementById('jd'), out=document.getElementById('jd-out'), go_=document.getElementById('jd-go'); if(!ta) return;
   var seq=0, ENDPOINT='https://portfolio-chat.shaon-kanti.workers.dev/match';
   function local(t){
-    var C=window.PortfolioChat, idx=C.makeIndex(C.buildKB({EMAIL:EMAIL,PROJECTS:PROJECTS,ARCHIVE:ARCHIVE,JOBS:JOBS,CAPS:CAPS,CERTS:CERTS,CONTESTS:CONTESTS,NEWS:NEWS,AWARDS:AWARDS,RESEARCH:RESEARCH}));
+    var C=window.PortfolioChat, idx=C.makeIndex(C.buildKB({EMAIL:EMAIL,PROJECTS:PROJECTS,ARCHIVE:ARCHIVE,JOBS:JOBS,CAPS:CAPS,CERTS:CERTS,CONTESTS:CONTESTS,NEWS:NEWS,AWARDS:AWARDS,RESEARCH:RESEARCH,PAPER:(typeof PAPER!=='undefined'?PAPER:null)}));
     var r=C.matchRole(idx,t); r.source='local'; return r;
   }
   function go(){

@@ -587,3 +587,9 @@ body[data-page="record"] footer.site,body[data-page="education"] footer.site{mar
 @media(max-width:420px){.m-list li{grid-template-columns:1fr; gap:6px}.match-in,.match-out{padding:18px}.match-banner{padding:20px}}
 .m-ev{margin-top:4px}.m-tag{font-size:11px; padding:2px 8px; border:1px solid var(--line); border-radius:999px; margin-left:6px; color:var(--muted)}
 .match-in .btn[disabled]{opacity:.6; cursor:wait}
+
+/* current research paper on the Research page */
+.paper{display:grid; grid-template-columns:240px minmax(0,1fr); gap:28px; align-items:start; padding:8px 0 18px}
+.paper-thumb{width:100%; height:auto; border:1px solid var(--line); border-radius:8px; color:var(--ink,currentColor)}
+@media (max-width:640px){.paper{grid-template-columns:1fr; gap:16px}.paper-thumb{max-width:320px}}
+.paper-tags{margin-top:16px}

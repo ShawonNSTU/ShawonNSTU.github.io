@@ -6,7 +6,7 @@ const path = require('path');
 const root = path.resolve(__dirname, '..');
 const E = require(path.join(root, 'assets/js/chat-engine.js'));
 const src = fs.readFileSync(path.join(root, 'data/content.js'), 'utf8');
-const names = ['EMAIL', 'PROJECTS', 'ARCHIVE', 'JOBS', 'CAPS', 'CERTS', 'CONTESTS', 'NEWS', 'AWARDS', 'RESEARCH'];
+const names = ['EMAIL', 'PROJECTS', 'ARCHIVE', 'JOBS', 'CAPS', 'CERTS', 'CONTESTS', 'NEWS', 'AWARDS', 'RESEARCH', 'PAPER'];
 const D = new Function(src + '\nreturn {' + names.map(n => n + ': typeof ' + n + " !== 'undefined' ? " + n + ' : undefined').join(',') + '};')();
 const kb = E.buildKB(D);
 const out = path.join(__dirname, 'worker/src/kb.json');
