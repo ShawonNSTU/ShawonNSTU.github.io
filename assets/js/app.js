@@ -106,7 +106,7 @@ function vResearch(){
   '</div>';
 }
 
-var CV_PDF='files/Shaon_Kanti_Dhar_CV.pdf?v=20261129';
+var CV_PDF='files/Shaon_Kanti_Dhar_CV.pdf?v=20261130';
 function vCV(){
   return '<div class="wrap">'+
   '<div class="cv-head"><div><span class="eyebrow">Curriculum vitae</span><h1 class="serif">My <em>CV</em></h1><p class="muted">Research interests, research and AI experience, work history, awards and skills.</p></div>'+

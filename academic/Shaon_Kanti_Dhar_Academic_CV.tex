@@ -57,10 +57,10 @@ Trustworthy AI for systems that act on people's behalf: verifying LLM agents bef
 \end{itemize}
 
 \Needspace{6\baselineskip}\section{Current Research}
-\entry{Catching Agent Runs That Will Break Their Requirements, Early}{Nov 2026 -- present}{Independent Project \textperiodcentered{} Early Stage}
+\entry{Verify Before You Spend: Runtime Verification of LLM Agent Trajectories}{2026}{Manuscript, not yet submitted}
 \begin{itemize}
-  \item Question: when an LLM agent run fails because it breaks a stated requirement, can a formal check on its plan or first few steps detect this early, explain which requirement is at risk, and stop it without stopping runs that would have succeeded?
-  \item Plan: write benchmark policies as temporal-logic requirements, monitor recorded agent runs, and measure failures caught, how early, and tokens saved; compare with and combine with learned early-stopping predictors.
+  \item In failed $\tau$-bench runs, the information that rules out an LLM agent's bad action is available after a median 10\% of the run's tokens, but the agent acts only after 71\%.
+  \item Checking each requested action against what the agent has already looked up saves about twice the tokens of blocking the action, across 40,000+ public runs from $\tau$-bench, $\tau^2$-bench and AgentDojo.
 \end{itemize}
 
 \Needspace{6\baselineskip}\section{Education}

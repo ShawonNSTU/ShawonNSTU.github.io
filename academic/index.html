@@ -75,6 +75,12 @@ footer p{margin:32px 0 0;padding-top:12px;border-top:1px solid var(--line)}
 li.item:target{background:var(--soft);outline:6px solid var(--soft);border-radius:4px}
 li.item[id]{scroll-margin-top:72px}
 .interests .ev{margin-top:10px;font-size:13.5px;color:var(--mute)}
+.pub{display:grid;grid-template-columns:200px minmax(0,1fr);gap:18px;align-items:start}
+.thumb{width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+@media (max-width:640px){.pub{grid-template-columns:1fr}.thumb{max-width:300px}}
+.more-news summary{cursor:pointer;color:var(--mute);font-size:14px;margin:8px 0 4px}
+.more-news summary:hover{color:var(--ink)}
+.more-news[open] summary{margin-bottom:8px}
 figure{margin:12px 0 4px}
 figure img{width:100%;height:auto;border-radius:6px;border:1px solid var(--line);display:block}
 figcaption{font-size:13.5px;color:var(--mute);margin-top:6px}
@@ -100,7 +106,7 @@ figcaption{font-size:13.5px;color:var(--mute);margin-top:6px}
   <p class="role">Project Leader, <a href="https://research.samsung.com/srbd">Samsung R&amp;D Institute Bangladesh</a>, Dhaka</p>
   <p class="focus">Research: Verifiable LLM agents (Trustworthy AI) and Security for IoT, wearables, and VR</p>
   <div class="links">
-   <a href="Shaon_Kanti_Dhar_Academic_CV.pdf?v=20261129">Academic CV (PDF)</a>
+   <a href="Shaon_Kanti_Dhar_Academic_CV.pdf?v=20261130">Academic CV (PDF)</a>
    <a href="https://patents.google.com/patent/US12153759B2/en">US Patent 12,153,759</a>
    <a href="https://orcid.org/0009-0008-7598-4338">ORCID</a>
    <a href="https://github.com/ShawonNSTU">GitHub</a>
@@ -134,12 +140,16 @@ figcaption{font-size:13.5px;color:var(--mute);margin-top:6px}
   <li><span class="d">Dec 2025</span><span>Promoted to Project Leader on SmartThings Pro, leading 12 engineers.</span></li>
   <li><span class="d">Aug 2025</span><span>Samsung approved my co-invented method for reducing light flicker in video using multiple camera sensors for filing as a US patent.</span></li>
   <li><span class="d">Q1 2025</span><span>Samsung Excellence Award for invention work on detecting missed speech during earbud calls and on Bluetooth multipoint security.</span></li>
+ </ul>
+ <details class="more-news"><summary>More news</summary>
+ <ul class="plain news">
   <li><span class="d">Mar 2025</span><span>Promoted to Lead Engineer.</span></li>
   <li><span class="d">Jan 2025</span><span>Next SmartThings, the SmartThings for Ships I helped build, was shown at CES 2025.</span></li>
   <li><span class="d">Nov 2024</span><span><a href="https://patents.google.com/patent/US12153759B2/en">US Patent 12,153,759</a> granted, for distinguishing intentional from accidental touches on wireless earbuds.</span></li>
   <li><span class="d">Sep 2024</span><span>Lounge and Virtual Studio shown at IFA 2024 in Berlin.</span></li>
   <li><span class="d">Q1 2024</span><span>Samsung Excellence Award for building an AI test-management system, now used by 40+ QA engineers.</span></li>
  </ul>
+ </details>
 </section>
 
 <section id="research">
@@ -167,17 +177,24 @@ figcaption{font-size:13.5px;color:var(--mute);margin-top:6px}
 
 <section id="current">
  <h2>Current research</h2>
- <div class="item proj">
-  <div class="row"><h3>Catching agent runs that will break their requirements, early</h3><span class="when">Nov 2026 – present</span></div>
-  <div class="meta">Independent Project · Early Stage</div>
-  <dl>
-   <dt>Question</dt><dd>LLM agents often keep calling tools and spending tokens on runs that are already bound to fail. When a run fails because it breaks a stated requirement, such as a policy rule or a required order of steps, can a formal check on its plan or first few steps detect that early, explain which requirement is at risk, and stop it without stopping runs that would have succeeded?</dd>
-   <dt>Plan</dt><dd>Write benchmark policies as temporal-logic requirements, monitor recorded agent runs against them, and measure how many failures are caught, how early, and how many tokens stopping them would save. Then compare with, and combine with, learned early-stopping predictors.</dd>
-   <dt>Why</dt><dd>Formal checks give an exact reason for stopping but cover only failures that break a written rule. Learned predictors cover more failures but cannot say why and sometimes stop good runs. I want to measure where each one helps.</dd>
-   <dt>Builds on</dt><dd>Runtime enforcement for LLM agents (for example AgentSpec, ICSE 2026), model checking of agent plans before execution (CaMeLoT), and learned early stopping (EarlyEval).</dd>
-  </dl>
-  <span class="tag">LLM agents</span><span class="tag">Runtime verification</span><span class="tag">Temporal logic</span><span class="tag">Inference cost</span>
- </div>
+ <div class="item proj"><div class="pub"><svg class="thumb" viewBox="0 0 240 150" role="img" aria-label="Timeline of a failed agent run: the deciding facts appear after 10% of tokens, the agent acts after 71%.">
+  <text x="12" y="22" font-size="11" fill="currentColor" opacity=".7">failed agent run (share of tokens)</text>
+  <rect x="12" y="62" width="216" height="14" rx="3" fill="currentColor" opacity=".12"/>
+  <rect x="33.6" y="62" width="131.8" height="14" fill="#d97706" opacity=".55"/>
+  <line x1="33.6" y1="48" x2="33.6" y2="90" stroke="#0b6466" stroke-width="2"/>
+  <line x1="165.4" y1="48" x2="165.4" y2="90" stroke="#b91c1c" stroke-width="2"/>
+  <text x="33.6" y="42" font-size="11" text-anchor="middle" fill="#0b6466">10%</text>
+  <text x="165.4" y="42" font-size="11" text-anchor="middle" fill="#b91c1c">71%</text>
+  <text x="33.6" y="104" font-size="10" text-anchor="middle" fill="currentColor" opacity=".8">facts known</text>
+  <text x="165.4" y="104" font-size="10" text-anchor="middle" fill="currentColor" opacity=".8">agent acts</text>
+  <text x="99.5" y="128" font-size="11" text-anchor="middle" fill="#b45309">early-detection window</text>
+  <text x="12" y="92" font-size="9" fill="currentColor" opacity=".6">0</text><text x="228" y="92" font-size="9" text-anchor="end" fill="currentColor" opacity=".6">100%</text>
+ </svg><div>
+  <div class="row"><h3>Verify Before You Spend: Runtime Verification of LLM Agent Trajectories</h3></div>
+  <div class="meta"><b>Shaon Kanti Dhar</b> · Independent Project · 2026</div>
+  <p>In failed τ-bench runs, the information that rules out an LLM agent's bad action is available after a median 10% of the run's tokens, but the agent acts only after 71%. Checking each requested action against what the agent has already looked up saves about twice the tokens of blocking the action, across 40,000+ public runs from τ-bench, τ²-bench and AgentDojo.</p>
+  <span class="tag">LLM agents</span><span class="tag">Runtime verification</span><span class="tag">Temporal logic</span><span class="tag">Agent safety</span>
+ </div></div></div>
 </section>
 
 <section id="patents">
