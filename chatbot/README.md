@@ -21,7 +21,7 @@ Visitor ──▶ chat panel (assets/js/chat.js)
 
 ## Status
 
-The Worker is deployed at `https://portfolio-chat.shaon-kanti.workers.dev` (account subdomain `shaon-kanti`) and the site points at it (`CHAT_ENDPOINT` in `assets/js/chat.js`). Models: `@cf/meta/llama-3.1-8b-instruct-fp8` for normal questions, `@cf/meta/llama-3.3-70b-instruct-fp8-fast` for assessments.
+The Worker is deployed at `https://portfolio-chat.shaon-kanti.workers.dev` (account subdomain `shaon-kanti`) and the site points at it (`CHAT_ENDPOINT` in `assets/js/chat.js`). Models: `@cf/meta/llama-3.1-8b-instruct-fp8-fast` for normal questions, `@cf/meta/llama-3.3-70b-instruct-fp8-fast` for assessments.
 
 To redeploy after changing `data/content.js` or the Worker: `cd chatbot/worker && npm run deploy`.
 
@@ -87,7 +87,7 @@ The built-in layer reads `data/content.js` directly in the browser, so it is alw
 
 Workers AI has a daily free allowance. Check the current figure in the Cloudflare dashboard, since it can change. When it runs out the Worker returns an error and the site uses the built-in answers until the next day.
 
-Models get retired. The first model I used, `llama-3.1-8b-instruct`, was deprecated on 2026-05-30 and the Worker then returned `model_unavailable`. If the chat ever shows built-in answers only, run `npx wrangler tail portfolio-chat` and look for `model_error`. To list current models: `npx wrangler ai models`. Then change `MODEL` in `wrangler.toml` to a text-generation model that returns `{"response": ...}` (the Llama family does) and redeploy.
+Models get retired. The first model I used, `llama-3.1-8b-instruct`, was deprecated on 2026-05-30 and the Worker then returned `model_unavailable`. Its replacement, `llama-3.1-8b-instruct-fp8`, was retired on 2026-11-20 (error 5028), so the Worker now uses `llama-3.1-8b-instruct-fp8-fast`. If the chat ever shows built-in answers only, run `npx wrangler tail portfolio-chat` and look for `model_error`. To list current models: `npx wrangler ai models`. Then change `MODEL` in `wrangler.toml` to a text-generation model that returns `{"response": ...}` (the Llama family does) and redeploy.
 
 ## Tests
 

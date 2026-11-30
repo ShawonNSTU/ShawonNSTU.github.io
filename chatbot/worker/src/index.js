@@ -104,7 +104,7 @@ async function matchRoute(body, env, cors) {
   const text = String(body && body.text || '').replace(/[\u0000-\u0009\u000b-\u001f\u007f<>]+/g, ' ').replace(/[ \t]+/g, ' ').replace(/\n{3,}/g, '\n\n').trim().slice(0, MAX_JD);
   if (text.length < 30) return json({ error: 'empty' }, 400, cors);
   try {
-    const model = env.MODEL_EVAL || env.MODEL || '@cf/meta/llama-3.1-8b-instruct-fp8';
+    const model = env.MODEL_EVAL || env.MODEL || '@cf/meta/llama-3.1-8b-instruct-fp8-fast';
     const input = { messages: [{ role: 'system', content: E.matchPrompt(index) }, { role: 'user', content: 'JOB DESCRIPTION:\n---\n' + text + '\n---' }], max_tokens: 1100, temperature: 0 };
     let match = null;
     for (let attempt = 0; attempt < 2 && !match; attempt++) {                       // one retry if the model's JSON is malformed
@@ -162,7 +162,7 @@ export default {
 
     try {
       const wantStream = body && body.stream === true;
-      const model = (evaluate && env.MODEL_EVAL) || env.MODEL || '@cf/meta/llama-3.1-8b-instruct-fp8';   // MODEL_EVAL is optional: a stronger model for assessment questions
+      const model = (evaluate && env.MODEL_EVAL) || env.MODEL || '@cf/meta/llama-3.1-8b-instruct-fp8-fast';   // MODEL_EVAL is optional: a stronger model for assessment questions
       const out = await runModel(env, { messages, max_tokens: evaluate ? 360 : 260, temperature: evaluate ? 0.1 : 0.2, ...(wantStream ? { stream: true } : {}) }, model);
       if (wantStream && out && typeof out.getReader === 'function') {
         return new Response(toClientStream(out, ctx.sources), { status: 200, headers: { 'Content-Type': 'text/event-stream; charset=utf-8', 'Cache-Control': 'no-store', 'X-Accel-Buffering': 'no', ...(cors || {}) } });
